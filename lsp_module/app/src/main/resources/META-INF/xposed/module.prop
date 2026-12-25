@@ -1,0 +1,8 @@
+id=com.monet.doubaoime.lsp
+name=DoubaoIme Monet (LSPosed)
+version=v1.0.5
+versionCode=6
+author=DoubaoMonet
+description=豆包输入法无损动态 Monet 取色模块（不改包名与官方签名）
+minApiVersion=100
+targetApiVersion=102

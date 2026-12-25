@@ -1,0 +1,38 @@
+# Build outputs and packages
+out/
+doubao_res_pack/
+*.apk
+*.aab
+*.idsig
+*.zip
+*.tmp
+
+# Signing keys and local secrets
+signing/
+*.jks
+*.keystore
+*.bks
+*.p12
+local.properties
+
+# Gradle, Kotlin & Android Studio
+.gradle/
+.kotlin/
+lsp_module/.gradle/
+lsp_module/.kotlin/
+lsp_module/build/
+lsp_module/app/build/
+.idea/
+*.iml
+captures/
+.cxx/
+
+# Local test screenshots and OS junk (allow README assets under docs/)
+*.jpg
+*.jpeg
+*.png
+!docs/*.jpg
+!docs/*.jpeg
+!docs/*.png
+.DS_Store
+Thumbs.db
